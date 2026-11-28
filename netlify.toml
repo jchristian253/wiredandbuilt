@@ -1,0 +1,119 @@
+# Canonical URL form for this site is the ".html" form (matches sitemap.xml and
+# every <link rel="canonical">). Keep ".html" in published links instead of
+# letting Netlify rewrite them to extensionless paths.
+[build.processing.html]
+  pretty_urls = false
+
+# /blog and /blog/ have no index page: send them to the article list on the homepage.
+[[redirects]]
+  from = "/blog"
+  to = "/#articles"
+  status = 301
+  force = true
+
+# Extensionless URLs -> canonical ".html" URLs.
+# Netlify serves both forms with a 200, so these must be forced (force = true).
+# Rules are listed per page on purpose: a generic "/blog/:slug" rule would also
+# match "/blog/article1.html" and break it.
+
+[[redirects]]
+  from = "/blog/article1"
+  to = "/blog/article1.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article2"
+  to = "/blog/article2.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article3"
+  to = "/blog/article3.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article4"
+  to = "/blog/article4.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article5"
+  to = "/blog/article5.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article6"
+  to = "/blog/article6.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article7-bambu-p1s"
+  to = "/blog/article7-bambu-p1s.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article8"
+  to = "/blog/article8.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article9"
+  to = "/blog/article9.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article10"
+  to = "/blog/article10.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article11"
+  to = "/blog/article11.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article12"
+  to = "/blog/article12.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article13"
+  to = "/blog/article13.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/article14"
+  to = "/blog/article14.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/privacy-policy.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/affiliate-disclosure"
+  to = "/affiliate-disclosure.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms-of-service"
+  to = "/terms-of-service.html"
+  status = 301
+  force = true
