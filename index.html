@@ -24,188 +24,183 @@
   <link rel="canonical" href="https://wiredandbuilt.com/">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Header -->
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="/" class="logo">Wired<span>And</span>Built</a>
-      <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">&#9776;</button>
-      <nav>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="/" class="wordmark">Wired<span>And</span>Built</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav" onclick="var n=document.getElementById('site-nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">&#9776;</button>
+      <nav id="site-nav" aria-label="Main">
         <a href="/">Home</a>
-        <a href="#articles">Articles</a>
-        <a href="#newsletter">Newsletter</a>
+        <a href="/#articles">Articles</a>
+        <a href="/#newsletter">Newsletter</a>
+        <a href="https://www.etsy.com/shop/wiredandbuilt" class="nav-shop" target="_blank" rel="noopener">Shop</a>
       </nav>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero">
+  <main>
+  <section class="intro">
     <h1>Built <span>different.</span><br>Wired <span>right.</span></h1>
     <p class="tagline">Hands-on guides for smart home builds, truck mods, and real-world DIY projects — by someone who actually does the work.</p>
-    <a href="#articles" class="cta-btn">Read the Latest</a>
   </section>
 
-  <!-- Featured Articles -->
-  <section class="articles-section" id="articles">
+  <section class="feature" aria-label="Featured story">
+    <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=1600&amp;q=80" alt="EV charging at home" width="1600" height="1065" fetchpriority="high">
+    <div class="feature-body">
+      <span class="kicker">EV</span>
+      <h2><a href="blog/article14.html">Level 1 vs Level 2 vs DC Fast Charging: What Actually Charges Your EV</a></h2>
+      <p class="dek">EV charging explained — the real difference between the three levels, what you actually need at home, and installation requirements.</p>
+      <div class="feature-meta">
+        <a href="blog/article14.html" class="btn-primary">Read the Story</a>
+        <span>May 26, 2026 &middot; 8 min read</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="stories" id="articles">
     <div class="section-heading">
       <h2>Latest Builds &amp; Guides</h2>
       <p>Deep-dive walkthroughs from the garage and the workbench.</p>
     </div>
-    <div class="articles-grid">
-
-      <article class="article-card">
-        <div class="card-image"><img src="images/card1-weather.jpg" alt="DIY Weather Station" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Smart Home</span>
-          <h3><a href="blog/article1.html">How I Built a $40 DIY Weather Station with Home Assistant</a></h3>
-          <p>A step-by-step build using an ESP32 and cheap sensors that feeds real-time local weather data straight into Home Assistant.</p>
+    <div class="story-grid story-grid--lead">
+      <article class="story-card story-card--wide">
+        <a class="story-image" href="blog/article13.html" tabindex="-1" aria-hidden="true"><img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=1200&amp;q=80" alt="Electrical subpanel installation" width="1200" height="802" loading="lazy" decoding="async"></a>
+        <div class="story-text">
+        <span class="kicker">Electrical</span>
+        <h3><a href="blog/article13.html">Subpanel Installation: When You Need One and How It Works</a></h3>
+        <p class="dek">When a subpanel makes sense, how to size it, feeder and grounding requirements, and what separates a smooth install from a code violation.</p>
+        <p class="story-date">May 19, 2026 &middot; 9 min read</p>
         </div>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="images/card2-truck.jpg" alt="Truck Mods" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Truck Mods</span>
-          <h3><a href="blog/article2.html">Chopacabra Cam Install on a 5.3 LY5 — Full Walkthrough</a></h3>
-          <p>The complete guide to swapping in a Chopacabra cam on a 5.3 LY5 — tools, torque specs, tips, and what I wish I knew before starting.</p>
-        </div>
+    </div>
+    <div class="story-grid">
+      <article class="story-card">
+        <a class="story-image" href="blog/article12.html" tabindex="-1" aria-hidden="true"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&amp;q=80" alt="Circuit breaker panel" width="600" height="400" loading="lazy" decoding="async"></a>
+        <span class="kicker">Electrical</span>
+        <h3><a href="blog/article12.html">How to Read a Circuit Breaker Panel — A Homeowner&#x27;s Guide</a></h3>
+        <p class="dek">What the numbers mean, how to reset a tripped breaker, and when to step back and call a licensed electrician.</p>
+        <p class="story-date">May 12, 2026 &middot; 8 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="images/card3-sensors.jpg" alt="Smart Home Sensors" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Smart Home</span>
-          <h3><a href="blog/article3.html">The Best Smart Home Sensors for Under $50 in 2025</a></h3>
-          <p>Zigbee, Z-Wave, and Wi-Fi sensors that actually work well without breaking the bank. Tested and ranked.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article11.html" tabindex="-1" aria-hidden="true"><img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&amp;q=80" alt="Goodman heat pump installation" width="600" height="400" loading="lazy" decoding="async"></a>
+        <span class="kicker">HVAC</span>
+        <h3><a href="blog/article11.html">Goodman Heat Pump Installation Guide: What Homeowners Need to Know</a></h3>
+        <p class="dek">Equipment costs, install costs, DIY vs licensed tech responsibilities, and the installation details that actually determine system longevity.</p>
+        <p class="story-date">May 5, 2026 &middot; 9 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="images/card4-wiring.jpg" alt="240V Outlet Wiring" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Electrical</span>
-          <h3><a href="blog/article4.html">How to Wire a 240V Outlet for a Welder or EV Charger — Electrician Explains</a></h3>
-          <p>A journeyman electrician breaks down wire gauge, breaker size, NEMA receptacle types, and NEC code for wiring a 240V outlet in your garage.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article10.html" tabindex="-1" aria-hidden="true"><img src="https://images.unsplash.com/photo-1531971589569-0d9370cbe1e5?w=600&amp;q=80" alt="Solar panels on overland truck roof rack" width="600" height="395" loading="lazy" decoding="async"></a>
+        <span class="kicker">Overlanding</span>
+        <h3><a href="blog/article10.html">Solar Power for Overlanding: How to Size a System for Your Truck Camp</a></h3>
+        <p class="dek">Calculate wattage needs, choose panels and charge controllers, and wire a clean dual-battery solar setup that actually works off-grid.</p>
+        <p class="story-date">April 28, 2026 &middot; 9 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="images/card5-wifi.jpg" alt="PoE Access Point Home Network" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Networking</span>
-          <h3><a href="blog/article5.html">How to Choose the Right PoE Access Point for Your Home Network</a></h3>
-          <p>WiFi 6 specs, ceiling vs wall mount, single AP vs mesh, and the best PoE access points at every price point for whole-home coverage.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article9.html" tabindex="-1" aria-hidden="true"><img src="/images/card9-structured-wiring.jpg" alt="Structured wiring ethernet and coax home network" width="1200" height="630" loading="lazy" decoding="async"></a>
+        <span class="kicker">Electrical</span>
+        <h3><a href="blog/article9.html">Structured Wiring for New Construction — A Tradesman&#x27;s Guide</a></h3>
+        <p class="dek">Plan and pull structured wiring the right way before your walls close up. Cat6 vs Cat6a, port placement, backer boxes, and a clean low-voltage strategy.</p>
+        <p class="story-date">April 21, 2026 &middot; 9 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="images/card6-dual-battery.jpg" alt="Overlanding truck dual battery setup" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Overlanding</span>
-          <h3><a href="blog/article6.html">Dual Battery Setup for Overlanding — Complete Wiring Guide</a></h3>
-          <p>Isolator vs DC-DC charger, wire sizing, fusing, and the right gear at every budget — everything you need to wire a second battery in your truck or 4x4.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article8.html" tabindex="-1" aria-hidden="true"><img src="/images/card8-wire-sizing.jpg" alt="Electrical wire copper conductors" width="1200" height="800" loading="lazy" decoding="async"></a>
+        <span class="kicker">Electrical</span>
+        <h3><a href="blog/article8.html">How to Size Wire for Long Runs — 100, 200, and 300 Feet</a></h3>
+        <p class="dek">Voltage drop kills performance on long wire runs. Here&#x27;s how to size wire correctly for 100, 200, and 300 foot circuits — with real examples for EV chargers, subpanels, and well pumps.</p>
+        <p class="story-date">April 14, 2026 &middot; 9 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="images/hero-workshop.jpg" alt="Maker workshop bench with wiring and electronics" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">3D Printing</span>
-          <h3><a href="blog/article7-bambu-p1s.html">Bambu Lab P1S Review: The Sweet Spot for Serious Makers</a></h3>
-          <p>500mm/s print speeds, fully enclosed chamber, AMS multi-material support — why the $699 P1S hits the price-to-performance sweet spot for makers.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article7-bambu-p1s.html" tabindex="-1" aria-hidden="true"><img src="/images/hero-workshop.jpg" alt="Maker workshop bench with wiring and electronics" width="1200" height="800" loading="lazy" decoding="async"></a>
+        <span class="kicker">3D Printing</span>
+        <h3><a href="blog/article7-bambu-p1s.html">Bambu Lab P1S Review: The Sweet Spot for Serious Makers</a></h3>
+        <p class="dek">500mm/s print speeds, fully enclosed chamber, AMS multi-material support — why the $699 P1S hits the price-to-performance sweet spot for makers.</p>
+        <p class="story-date">April 9, 2026 &middot; 8 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="images/card8-wire-sizing.jpg" alt="Electrical wire copper conductors" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Electrical</span>
-          <h3><a href="blog/article8.html">How to Size Wire for Long Runs — 100, 200, and 300 Feet</a></h3>
-          <p>Voltage drop kills performance on long wire runs. Here's how to size wire correctly for 100, 200, and 300 foot circuits — with real examples for EV chargers, subpanels, and well pumps.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article6.html" tabindex="-1" aria-hidden="true"><img src="/images/card6-dual-battery.jpg" alt="Overlanding truck dual battery setup" width="600" height="400" loading="lazy" decoding="async"></a>
+        <span class="kicker">Overlanding</span>
+        <h3><a href="blog/article6.html">Dual Battery Setup for Overlanding — Complete Wiring Guide</a></h3>
+        <p class="dek">Isolator vs DC-DC charger, wire sizing, fusing, and the right gear at every budget — everything you need to wire a second battery in your truck or 4x4.</p>
+        <p class="story-date">March 31, 2026 &middot; 9 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="images/card9-structured-wiring.jpg" alt="Structured wiring ethernet and coax home network" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Electrical</span>
-          <h3><a href="blog/article9.html">Structured Wiring for New Construction — A Tradesman's Guide</a></h3>
-          <p>Plan and pull structured wiring the right way before your walls close up. Cat6 vs Cat6a, port placement, backer boxes, and a clean low-voltage strategy.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article5.html" tabindex="-1" aria-hidden="true"><img src="/images/card5-wifi.jpg" alt="PoE Access Point Home Network" width="600" height="337" loading="lazy" decoding="async"></a>
+        <span class="kicker">Networking</span>
+        <h3><a href="blog/article5.html">How to Choose the Right PoE Access Point for Your Home Network</a></h3>
+        <p class="dek">WiFi 6 specs, ceiling vs wall mount, single AP vs mesh, and the best PoE access points at every price point for whole-home coverage.</p>
+        <p class="story-date">March 29, 2026 &middot; 7 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="https://images.unsplash.com/photo-1531971589569-0d9370cbe1e5?w=600&q=80" alt="Solar panels on overland truck roof rack" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Overlanding</span>
-          <h3><a href="blog/article10.html">Solar Power for Overlanding: How to Size a System for Your Truck Camp</a></h3>
-          <p>Calculate wattage needs, choose panels and charge controllers, and wire a clean dual-battery solar setup that actually works off-grid.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article4.html" tabindex="-1" aria-hidden="true"><img src="/images/card4-wiring.jpg" alt="240V Outlet Wiring" width="600" height="401" loading="lazy" decoding="async"></a>
+        <span class="kicker">Electrical</span>
+        <h3><a href="blog/article4.html">How to Wire a 240V Outlet for a Welder or EV Charger — Electrician Explains</a></h3>
+        <p class="dek">A journeyman electrician breaks down wire gauge, breaker size, NEMA receptacle types, and NEC code for wiring a 240V outlet in your garage.</p>
+        <p class="story-date">March 29, 2026 &middot; 9 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80" alt="Goodman heat pump installation" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">HVAC</span>
-          <h3><a href="blog/article11.html">Goodman Heat Pump Installation Guide: What Homeowners Need to Know</a></h3>
-          <p>Equipment costs, install costs, DIY vs licensed tech responsibilities, and the installation details that actually determine system longevity.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article3.html" tabindex="-1" aria-hidden="true"><img src="/images/card3-sensors.jpg" alt="Smart Home Sensors" width="600" height="400" loading="lazy" decoding="async"></a>
+        <span class="kicker">Smart Home</span>
+        <h3><a href="blog/article3.html">The Best Smart Home Sensors for Under $50 in 2025</a></h3>
+        <p class="dek">Zigbee, Z-Wave, and Wi-Fi sensors that actually work well without breaking the bank. Tested and ranked.</p>
+        <p class="story-date">March 28, 2025 &middot; 9 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Circuit breaker panel" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Electrical</span>
-          <h3><a href="blog/article12.html">How to Read a Circuit Breaker Panel — A Homeowner's Guide</a></h3>
-          <p>What the numbers mean, how to reset a tripped breaker, and when to step back and call a licensed electrician.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article1.html" tabindex="-1" aria-hidden="true"><img src="/images/card1-weather.jpg" alt="DIY Weather Station" width="600" height="400" loading="lazy" decoding="async"></a>
+        <span class="kicker">Smart Home</span>
+        <h3><a href="blog/article1.html">How I Built a $40 DIY Weather Station with Home Assistant</a></h3>
+        <p class="dek">A step-by-step build using an ESP32 and cheap sensors that feeds real-time local weather data straight into Home Assistant.</p>
+        <p class="story-date">March 25, 2025 &middot; 8 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80" alt="Electrical subpanel installation" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">Electrical</span>
-          <h3><a href="blog/article13.html">Subpanel Installation: When You Need One and How It Works</a></h3>
-          <p>When a subpanel makes sense, how to size it, feeder and grounding requirements, and what separates a smooth install from a code violation.</p>
-        </div>
+      <article class="story-card">
+        <a class="story-image" href="blog/article2.html" tabindex="-1" aria-hidden="true"><img src="/images/card2-truck.jpg" alt="Truck Mods" width="600" height="338" loading="lazy" decoding="async"></a>
+        <span class="kicker">Truck Mods</span>
+        <h3><a href="blog/article2.html">Chopacabra Cam Install on a 5.3 LY5 — Full Walkthrough</a></h3>
+        <p class="dek">The complete guide to swapping in a Chopacabra cam on a 5.3 LY5 — tools, torque specs, tips, and what I wish I knew before starting.</p>
+        <p class="story-date">March 20, 2025 &middot; 10 min read</p>
       </article>
-
-      <article class="article-card">
-        <div class="card-image"><img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=600&q=80" alt="EV charging at home" style="width:100%;height:200px;object-fit:cover;border-radius:6px 6px 0 0;"></div>
-        <div class="card-body">
-          <span class="card-tag">EV</span>
-          <h3><a href="blog/article14.html">Level 1 vs Level 2 vs DC Fast Charging: What Actually Charges Your EV</a></h3>
-          <p>EV charging explained — the real difference between the three levels, what you actually need at home, and installation requirements.</p>
-        </div>
-      </article>
-
     </div>
   </section>
 
-  <!-- Newsletter -->
   <section class="newsletter" id="newsletter">
-    <h2>Get the Build List</h2>
-    <p>New projects, gear reviews, and shop tips delivered to your inbox. No spam — just builds.</p>
-    <a href="https://wiredandbuilt.kit.com/75ec1a91aa" class="cta-btn" target="_blank" rel="noopener">Subscribe Free</a>
+    <div class="newsletter-inner">
+      <div>
+        <span class="kicker">The Newsletter</span>
+        <h2>Get the Build List</h2>
+      </div>
+      <div>
+        <p>New projects, gear reviews, and shop tips delivered to your inbox. No spam — just builds.</p>
+        <a href="https://wiredandbuilt.kit.com/75ec1a91aa" class="btn-primary" target="_blank" rel="noopener">Subscribe Free</a>
+      </div>
+    </div>
   </section>
+  </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="footer-inner">
-      <div class="footer-links">
-        <a href="/">Home</a>
-        <a href="#articles">Articles</a>
-        <a href="#newsletter">Newsletter</a>
-        <a href="/privacy-policy.html">Privacy Policy</a>
-        <a href="/affiliate-disclosure.html">Affiliate Disclosure</a>
-        <a href="/terms-of-service.html">Terms of Service</a>
+      <div class="footer-top">
+        <div>
+          <a href="/" class="wordmark">Wired<span>And</span>Built</a>
+          <p class="footer-tagline">Built different. Wired right.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/privacy-policy.html">Privacy Policy</a>
+          <a href="/#articles">Articles</a>
+          <a href="/affiliate-disclosure.html">Affiliate Disclosure</a>
+          <a href="/#newsletter">Newsletter</a>
+          <a href="/terms-of-service.html">Terms of Service</a>
+          <a href="https://www.etsy.com/shop/wiredandbuilt" target="_blank" rel="noopener">Shop</a>
+        </div>
       </div>
-      <p>&copy; 2025 WiredAndBuilt. All rights reserved. Built different. Wired right.</p>
-      <p style="margin-top:0.5rem;font-size:0.8rem;">As an Amazon Associate I earn from qualifying purchases.</p>
-      <p style="margin-top:0.5rem;font-size:0.75rem;color:#888;">⚠️ <strong>Disclaimer:</strong> All content on WiredAndBuilt is for informational and educational purposes only. Any DIY, electrical, or mechanical projects you undertake are done at your own risk and skill level. Always follow local codes, manufacturer instructions, and consult a licensed professional when required. WiredAndBuilt assumes no liability for any injury, damage, or loss resulting from the use of information on this site.</p>
+      <p>&copy; 2026 WiredAndBuilt. All rights reserved.</p>
+      <p class="footer-small">As an Amazon Associate I earn from qualifying purchases.</p>
+      <p class="footer-small">⚠️ <strong>Disclaimer:</strong> All content on WiredAndBuilt is for informational and educational purposes only. Any DIY, electrical, or mechanical projects you undertake are done at your own risk and skill level. Always follow local codes, manufacturer instructions, and consult a licensed professional when required. WiredAndBuilt assumes no liability for any injury, damage, or loss resulting from the use of information on this site.</p>
     </div>
   </footer>
 
