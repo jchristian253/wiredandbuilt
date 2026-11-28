@@ -18,7 +18,14 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://wiredandbuilt.com/blog/article12.html">
   <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://wiredandbuilt.com/images/hero-workshop.jpg">
+  <meta name="twitter:image" content="https://wiredandbuilt.com/images/hero-workshop.jpg">
   <link rel="canonical" href="https://wiredandbuilt.com/blog/article12.html">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
   <link rel="stylesheet" href="../styles.css">
   <script type="application/ld+json">
   {
@@ -33,27 +40,35 @@
   </script>
 </head>
 <body>
-  <header>
-    <nav>
-      <div class="logo"><a href="../">WiredAndBuilt</a></div>
-      <div class="nav-links">
-        <a href="../">Home</a>
-        <a href="../#articles">Articles</a>
-        <a href="https://www.etsy.com/shop/wiredandbuilt" target="_blank">Shop</a>
-      </div>
-    </nav>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="/" class="wordmark">Wired<span>And</span>Built</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav" onclick="var n=document.getElementById('site-nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">&#9776;</button>
+      <nav id="site-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/#articles">Articles</a>
+        <a href="/#newsletter">Newsletter</a>
+        <a href="https://www.etsy.com/shop/wiredandbuilt" class="nav-shop" target="_blank" rel="noopener">Shop</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="article-content">
-    <article>
-      <div class="article-header">
-        <span class="article-date">May 12, 2026</span>
-        <span class="article-read-time"> • 8 min read</span>
-      </div>
+  <main>
+  <header class="article-hero">
+    <div class="article-hero-text">
+      <p class="breadcrumb"><a href="../">Home</a> &rarr; <a href="../#articles">Articles</a></p>
+      <span class="kicker">Electrical</span>
       <h1>How to Read a Circuit Breaker Panel — A Homeowner's Guide</h1>
-      <p class="lead">Your electrical panel — also called a breaker box, load center, or consumer unit — is the nerve center of your home's electrical system. Most homeowners avoid it. That's a mistake. Knowing how to read it can save you time, money, and in the right situation, your life.</p>
+      <div class="article-meta"><span>May 12, 2026</span><span>8 min read</span></div>
+    </div>
+    <figure class="article-hero-media">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&amp;q=80" alt="Open electrical panel showing circuit breakers" width="1600" height="1067" fetchpriority="high">
+    </figure>
+  </header>
 
-      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80" alt="Open electrical panel showing circuit breakers" class="article-image">
+  <article class="article-content">
+      <p class="lead">Your electrical panel — also called a breaker box, load center, or consumer unit — is the nerve center of your home's electrical system. Most homeowners avoid it. That's a mistake. Knowing how to read it can save you time, money, and in the right situation, your life.</p>
 
       <p><em>Affiliate Disclosure: This article contains Amazon affiliate links. If you purchase through these links, I earn a small commission at no extra cost to you.</em></p>
 
@@ -118,8 +133,7 @@
       <p>Your electrical panel isn't mysterious once you understand the basics. Main breaker at the top, branch circuits below, numbers on each breaker tell you the amp rating, and the directory on the door tells you what each one controls.</p>
       <p>Know where it is. Know how to reset a breaker. Know when to step back and call for help. That's enough to keep you safe and handle the small stuff without waiting for an electrician for things like a tripped kitchen circuit.</p>
       <p>And if your panel is still using Federal Pacific breakers — that's the one upgrade I'd prioritize sooner rather than later. Those panels have a documented failure rate that isn't worth gambling on.</p>
-    </article>
-
+    
     <aside class="article-sidebar">
       <h3>Tools Mentioned</h3>
       <ul>
@@ -128,13 +142,63 @@
         <li><a href="https://www.amazon.com/dp/B07Q4GIDYM" target="_blank">Basic Multimeter</a> — for checking voltage and continuity</li>
       </ul>
     </aside>
+  </article>
+
+  <section class="more-stories">
+    <div class="stories">
+      <div class="section-heading">
+        <h2>More Stories</h2>
+        <p>Keep reading from the garage and the workbench.</p>
+      </div>
+      <div class="story-grid">
+        <article class="story-card">
+          <a class="story-image" href="/blog/article14.html" tabindex="-1" aria-hidden="true"><img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=600&amp;q=80" alt="EV charging at home" width="600" height="399" loading="lazy" decoding="async"></a>
+          <span class="kicker">EV</span>
+          <h3><a href="/blog/article14.html">Level 1 vs Level 2 vs DC Fast Charging: What Actually Charges Your EV</a></h3>
+          <p class="dek">EV charging explained — the real difference between the three levels, what you actually need at home, and installation requirements.</p>
+          <p class="story-date">May 26, 2026 &middot; 8 min read</p>
+        </article>
+        <article class="story-card">
+          <a class="story-image" href="/blog/article13.html" tabindex="-1" aria-hidden="true"><img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&amp;q=80" alt="Electrical subpanel installation" width="600" height="401" loading="lazy" decoding="async"></a>
+          <span class="kicker">Electrical</span>
+          <h3><a href="/blog/article13.html">Subpanel Installation: When You Need One and How It Works</a></h3>
+          <p class="dek">When a subpanel makes sense, how to size it, feeder and grounding requirements, and what separates a smooth install from a code violation.</p>
+          <p class="story-date">May 19, 2026 &middot; 9 min read</p>
+        </article>
+        <article class="story-card">
+          <a class="story-image" href="/blog/article11.html" tabindex="-1" aria-hidden="true"><img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&amp;q=80" alt="Goodman heat pump installation" width="600" height="400" loading="lazy" decoding="async"></a>
+          <span class="kicker">HVAC</span>
+          <h3><a href="/blog/article11.html">Goodman Heat Pump Installation Guide: What Homeowners Need to Know</a></h3>
+          <p class="dek">Equipment costs, install costs, DIY vs licensed tech responsibilities, and the installation details that actually determine system longevity.</p>
+          <p class="story-date">May 5, 2026 &middot; 9 min read</p>
+        </article>
+      </div>
+    </div>
+  </section>
   </main>
 
-  <footer>
-    <div class="footer-content">
-      <p>&copy; 2026 WiredAndBuilt. Built with purpose.</p>
-      <p><a href="../privacy-policy.html">Privacy Policy</a> | <a href="../affiliate-disclosure.html">Affiliate Disclosure</a> | <a href="../terms-of-service.html">Terms of Service</a></p>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <a href="/" class="wordmark">Wired<span>And</span>Built</a>
+          <p class="footer-tagline">Built different. Wired right.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/privacy-policy.html">Privacy Policy</a>
+          <a href="/#articles">Articles</a>
+          <a href="/affiliate-disclosure.html">Affiliate Disclosure</a>
+          <a href="/#newsletter">Newsletter</a>
+          <a href="/terms-of-service.html">Terms of Service</a>
+          <a href="https://www.etsy.com/shop/wiredandbuilt" target="_blank" rel="noopener">Shop</a>
+        </div>
+      </div>
+      <p>&copy; 2026 WiredAndBuilt. All rights reserved.</p>
+      <p class="footer-small">As an Amazon Associate I earn from qualifying purchases.</p>
+      <p class="footer-small">⚠️ <strong>Disclaimer:</strong> All content on WiredAndBuilt is for informational and educational purposes only. Any DIY, electrical, or mechanical projects you undertake are done at your own risk and skill level. Always follow local codes, manufacturer instructions, and consult a licensed professional when required. WiredAndBuilt assumes no liability for any injury, damage, or loss resulting from the use of information on this site.</p>
     </div>
   </footer>
+
 </body>
 </html>
