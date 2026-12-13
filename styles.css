@@ -498,6 +498,122 @@ nav a:hover {
   color: var(--orange);
 }
 
+/* Review components (used by blog/article7-bambu-p1s.html) */
+.article-content .specs {
+  background: var(--bg-light);
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.article-content .specs h3 {
+  margin-top: 0;
+}
+
+.spec-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.spec-item {
+  background: var(--bg-card);
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 0.6rem 0.9rem;
+}
+
+.spec-label {
+  color: var(--gray);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.spec-value {
+  color: var(--white);
+  font-size: 1.05rem;
+}
+
+.article-content .highlight {
+  background: rgba(232, 100, 10, 0.08);
+  border-left: 3px solid var(--orange);
+  border-radius: 0 6px 6px 0;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  color: var(--gray-light);
+}
+
+.pros-cons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.pros,
+.cons {
+  background: var(--bg-light);
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+.pros {
+  border-top: 3px solid #4caf50;
+}
+
+.cons {
+  border-top: 3px solid #e53935;
+}
+
+.pros h4,
+.cons h4 {
+  margin-bottom: 0.5rem;
+}
+
+.pros h4 {
+  color: #81c784;
+}
+
+.cons h4 {
+  color: #ef9a9a;
+}
+
+.pros ul,
+.cons ul {
+  margin-bottom: 0;
+}
+
+.article-content .cta {
+  background: var(--bg-light);
+  border: 1px solid #333;
+  border-top: 3px solid var(--orange);
+  border-radius: 8px;
+  padding: 1.75rem 1.5rem;
+  margin: 2.5rem 0;
+  text-align: center;
+}
+
+.article-content .cta h3 {
+  margin-top: 0;
+}
+
+.cta .btn {
+  display: inline-block;
+  background: var(--orange);
+  color: var(--white);
+  padding: 0.6rem 1.5rem;
+  border-radius: 5px;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+
+.cta .btn:hover {
+  background: var(--orange-hover);
+  color: var(--white);
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .hero h1 {
@@ -519,6 +635,11 @@ nav a:hover {
   .article-meta {
     flex-direction: column;
     gap: 0.35rem;
+  }
+
+  .spec-grid,
+  .pros-cons {
+    grid-template-columns: 1fr;
   }
 
   nav {
