@@ -101,6 +101,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/wa-06a-exam-study-guide"
+  to = "/blog/wa-06a-exam-study-guide.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/privacy-policy"
   to = "/privacy-policy.html"
   status = 301
