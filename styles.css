@@ -1181,3 +1181,46 @@ img {
     width: 100%;
   }
 }
+
+/* About page */
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.article-content a.about-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1.25rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--orange);
+  border-radius: 4px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.article-content a.about-card strong {
+  font-family: var(--display);
+  font-size: 1.5rem;
+  line-height: 1.05;
+}
+
+.article-content a.about-card:hover {
+  border-top-color: var(--navy);
+  color: var(--ink);
+}
+
+.contact-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.masthead nav a[aria-current="page"] {
+  color: var(--orange-deep);
+}

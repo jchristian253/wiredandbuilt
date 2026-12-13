@@ -117,3 +117,15 @@
   to = "/terms-of-service.html"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact"
+  to = "/about.html#contact"
+  status = 301
+  force = true
