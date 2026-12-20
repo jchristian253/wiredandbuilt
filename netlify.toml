@@ -117,3 +117,27 @@
   to = "/terms-of-service.html"
   status = 301
   force = true
+
+# ---------------------------------------------------------------------------
+# Browser security headers (all pages).
+# Fonts and article images are self-hosted (/fonts/, /images/), so the CSP only
+# allows this site plus Google Analytics (GA4 G-QTQKY3YVMT). The GA4 bootstrap
+# and nav toggle live in /js/site.js, so no inline scripts are needed.
+# Inline style="" attributes are used in some articles, hence 'unsafe-inline'
+# for styles only.
+# ---------------------------------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; upgrade-insecure-requests"
+
+# Self-hosted font files have content-hashed names: cache for a year.
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
